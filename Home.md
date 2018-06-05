@@ -37,7 +37,8 @@ __Defaultni zivatelia__
 
 ## Use Case diagram
 
-
+[[/images/use_case_diagram.png]]
 
 ## Class diagram
 
+[[/images/class_diagram.png]]
